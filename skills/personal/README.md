@@ -17,3 +17,12 @@ Pavi's own skills — not synced from upstream.
 
 - **[edit-article](./edit-article/SKILL.md)** — Edit and improve articles by restructuring sections, improving clarity, and tightening prose.
 - **[obsidian-vault](./obsidian-vault/SKILL.md)** — Search, create, and manage notes in an Obsidian vault with wikilinks and index notes.
+
+**Model-invoked (third-party copies)**
+
+- **[find-skills](./find-skills/SKILL.md)** — Find and install skills from the open skills ecosystem; asks before installing. (From [vercel-labs/skills](https://github.com/vercel-labs/skills), MIT)
+- **[frontend-design](./frontend-design/SKILL.md)** — Distinctive, intentional UI design that avoids the usual AI-generated look. (From [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0)
+- **[impeccable](./impeccable/SKILL.md)** — Design, critique, audit and polish frontends. Downloads its own engine binary on first use. (From [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Apache-2.0)
+- **[design-taste-frontend](./design-taste-frontend/SKILL.md)** — Art direction, reference assets and a browser check for websites and dashboards. Needs Node 22+; runs a Stop hook. (From [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT)
+
+Copied unmodified at: `find-skills` f58cf8a, `frontend-design` 719bc4d, `impeccable` 627cccb, `design-taste-frontend` 033b4aa. To update, replace the folder with the upstream version and keep its licence file.

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Generates .claude-plugin/plugin.json by scanning skill directories.
-# Excludes in-progress/ and deprecated/ buckets.
+# Excludes in-progress/ and deprecated/ buckets, and subskills/ nested inside a skill.
 # Run after cloning or after merging upstream to pick up all skills
 # (including personal ones) without manually editing plugin.json.
 
@@ -19,6 +19,7 @@ done < <(find "$REPO/skills" "$REPO/vendors" -name SKILL.md \
   -not -path '*/deprecated/*' \
   -not -path '*/in-progress/*' \
   -not -path '*/plugins/*' \
+  -not -path '*/subskills/*' \
   -print0 | sort -z)
 
 {

@@ -34,7 +34,8 @@ function extractDescription(skillDir) {
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const repoRoot = join(__dirname, '..', '..');
 const bundleDir = join(__dirname, '..', 'bundled-skills');
-const EXCLUDE = new Set(['in-progress', 'deprecated', 'plugins']);
+// design-taste-frontend ships ~117 MB of assets, too big for an npx download
+const EXCLUDE = new Set(['in-progress', 'deprecated', 'plugins', 'design-taste-frontend']);
 
 if (existsSync(bundleDir)) rmSync(bundleDir, { recursive: true });
 mkdirSync(bundleDir, { recursive: true });

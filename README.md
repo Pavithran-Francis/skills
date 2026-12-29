@@ -87,6 +87,10 @@ git subtree pull --prefix vendors/superpowers superpowers main --squash
 | Set up an isolated git worktree               | _(auto)_ `using-git-worktrees` |
 | Finish a branch (merge/PR/cleanup)            | _(auto)_ `finishing-a-development-branch` |
 | Write new skills with TDD                     | _(auto)_ `writing-skills`  |
+| Find or install a new skill                   | _(auto)_ `find-skills` |
+| Build UI that doesn't look AI-generated       | _(auto)_ `frontend-design` |
+| Critique or polish an existing UI             | _(auto)_ `impeccable` |
+| Art-direct a site with reference assets       | _(auto)_ `design-taste-frontend` |
 
 Skills marked _(auto)_ are model-invoked — the agent reaches for them when the task fits. All others require you to type the command.
 
@@ -108,6 +112,10 @@ My own skills, not synced from upstream.
 **Model-invoked**
 
 - **[obsidian-vault](./skills/personal/obsidian-vault/SKILL.md)** — Search, create, and manage notes in the Obsidian vault with wikilinks and index notes.
+- **[find-skills](./skills/personal/find-skills/SKILL.md)** — Find and install skills from the open skills ecosystem; asks before installing. (From [vercel-labs/skills](https://github.com/vercel-labs/skills), MIT)
+- **[frontend-design](./skills/personal/frontend-design/SKILL.md)** — Distinctive, intentional UI design that avoids the usual AI-generated look. (From [anthropics/skills](https://github.com/anthropics/skills), Apache-2.0)
+- **[impeccable](./skills/personal/impeccable/SKILL.md)** — Design, critique, audit and polish frontends. Downloads its own engine binary on first use. (From [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Apache-2.0)
+- **[design-taste-frontend](./skills/personal/design-taste-frontend/SKILL.md)** — Art direction, reference assets and a browser check for websites and dashboards. Needs Node 22+; runs a Stop hook. (From [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT)
 
 ### Caveman
 
